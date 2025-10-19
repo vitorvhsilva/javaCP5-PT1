@@ -10,6 +10,11 @@ O sistema demonstra as principais etapas de um canal seguro:
 5. Encerramento da conexão  
 
 ---
+## Integrantes
+
+Vitor Hugo da Silva - RM558961
+
+---
 
 ## Algoritmo RSA Utilizado
 
